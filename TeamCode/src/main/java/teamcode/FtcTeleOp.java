@@ -310,13 +310,14 @@ public class FtcTeleOp extends FtcOpMode
                 if(pressed) {
                     shoot(pressed, false);
                 } else {
-                    robot.indexer.subsystemAction(Indexer.Action.STOP, null);
+                    robot.indexer.subsystemAction(Indexer.Action.EJECT, null);
                 }
                 break;
 
             case LeftTrigger:
                 if(pressed) {
                     robot.intake.subsystemAction(Intake.Action.INTAKE, null);
+
                 } else {
                     robot.intake.subsystemAction(Intake.Action.STOP, null);
                 }
