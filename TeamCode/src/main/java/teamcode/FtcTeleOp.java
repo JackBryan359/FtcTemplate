@@ -31,7 +31,7 @@ import ftclib.driverio.FtcGamepad;
 import ftclib.robotcore.FtcOpMode;
 import teamcode.indicators.RumbleIndicator;
 import teamcode.subsystems.DriveBase;
-import teamcode.subsystems.Indexer;
+//import teamcode.subsystems.Indexer;
 import teamcode.subsystems.Intake;
 import teamcode.subsystems.Shooter;
 import teamcode.vision.Vision;
@@ -263,9 +263,9 @@ public class FtcTeleOp extends FtcOpMode
      */
     public void shoot(boolean pressed, boolean secondPressed) {
         if(pressed && robot.shooter.atShootingSpeed()) {
-            robot.indexer.subsystemAction(Indexer.Action.INTAKE, null);
+            robot.intake.subsystemAction(Intake.Action.INTAKE, null);
         } else if (secondPressed) {
-            robot.indexer.subsystemAction(Indexer.Action.INTAKE, null);
+            robot.intake.subsystemAction(Intake.Action.INTAKE, null);
         }
     }
     public void driverButtonEvent(FtcGamepad.ButtonType button, boolean pressed)
