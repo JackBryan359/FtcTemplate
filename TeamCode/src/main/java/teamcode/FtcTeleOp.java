@@ -298,7 +298,6 @@ public class FtcTeleOp extends FtcOpMode
             case Y:
                 if(pressed) {
                     robot.shooter.subsystemAction(Shooter.Action.STOP, null);
-
                 }
 
                 break;
